@@ -56,3 +56,21 @@ A2, self-score 46/50 (C1 9, C2 10, C3 9, C4 9, C5 9), 127 characters:
 Sorry, my alarm went off in my dream: I showered, commuted, survived two meetings, then woke up at 8:40 late and already tired.
 
 Why it beats the field shape: most entries will blame a dead/snoozed alarm or stack mishaps. This one makes the alarm actively deceive: it fired, just in the wrong reality, so the disaster is entirely its fault while the speaker did everything right, twice. The escalation shower → commute → two meetings is lived-in Monday texture, and the final "already tired" reframes lateness as having already worked a shift. No pun, no warm-up, reads exactly like a text someone would send.
+
+## Revision round (2026-12-28)
+
+Re-reading A2 aloud, "late and already tired" describes the feeling but
+spends the last beat on an adjective. Three closings were tested against
+the same rubric:
+
+- R1 (A2): "...then woke up at 8:40 late and already tired." 46/50.
+- R2: "...then woke at 8:40, late for a shift I'd already worked."
+  9/10/10/10/9 = 48/50. The paradox is the punch: the speaker is late
+  *and* has already done the work, so the alarm's deception costs twice.
+  Dropping "up" tightens the rhythm; "shift" is more lived-in than "tired".
+- R3: "...then woke at 8:40 and had to do Monday twice." 9/9/8/9/9 = 44.
+  Clean, but "do Monday twice" is a familiar shape and loses the meetings.
+
+Winner R2, 140 characters:
+
+Sorry, my alarm went off in my dream: I showered, commuted, survived two meetings, then woke at 8:40, late for a shift I'd already worked.
