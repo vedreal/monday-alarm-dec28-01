@@ -4,7 +4,7 @@ import os
 
 ENTRY = (
     "Sorry, my alarm went off in my dream: I showered, commuted, "
-    "survived two meetings, then woke up at 8:40 late and already tired."
+    "survived two meetings, then woke at 8:40, late for a shift I'd already worked."
 )
 
 
